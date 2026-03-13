@@ -1,0 +1,128 @@
+.page { display: none; }
+.page.active { display: block; }
+body.not-authenticated .role-logged-in { display: none; }
+body.authenticated .role-logged-out { display: none; }
+.role-admin { display: none; }
+body.is-admin .role-admin { display: block !important; }
+
+:root {
+    --primary-blue: #2563eb;
+    --hover-blue: #1d4ed8;
+    --bg-gray: #f1f5f9;
+    --text-dark: #0f172a;
+    --text-muted: #64748b;
+    --white: #ffffff;
+    --accent-gradient: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+}
+
+body {
+    background-color: var(--bg-gray);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text-dark);
+}
+
+.navbar {
+    background: var(--accent-gradient) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+}
+
+.login-wrapper {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 2.5rem;
+    background: var(--white);
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.login-icon {
+    display: none;
+}
+
+.login-title {
+    color: var(--text-dark);
+    font-weight: 800;
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.login-subtitle {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+/* Input Fields */
+.form-control {
+    border: 1px solid #e2e8f0;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    background-color: #f8fafc;
+}
+
+.form-control:focus {
+    background-color: var(--white);
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+/* Global Button Override */
+.btn-primary, .login-card button {
+    background: var(--accent-gradient);
+    border: none;
+    padding: 0.8rem;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover, .login-card button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    background: #1d4ed8;
+}
+
+/* Tables & Data Cards */
+.table {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    border: none !important;
+}
+
+.table thead {
+    background-color: #f8fafc;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.modal-footer {
+    justify-content: flex-start !important;
+    border-top: none !important;
+    padding-left: 1.25rem;
+}    
